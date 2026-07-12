@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:paddingBottom="60dp"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:id="@+id/linearLayoutForCourses"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <!-- 동적으로 TextView를 추가할 곳 -->
+            <Button
+                android:id="@+id/btn_page_chaange"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                android:layout_gravity="center_horizontal|bottom"
+                android:layout_marginBottom="20dp"
+                android:layout_marginTop="20dp"
+                android:fontFamily="@font/k2"
+                android:backgroundTint="#6200EE"
+                android:textSize="20dp"
+                android:text="학년별 시간표 바로가기" />
+
+            <Button
+                android:id="@+id/btn_go_to_test_page"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                android:fontFamily="@font/k2"
+                android:textSize="20dp"
+                android:text="자소서 작성하기"
+                android:backgroundTint="#6200EE"/>
+        </LinearLayout>
+    </ScrollView>
+
+</FrameLayout>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <EditText
+        android:id="@+id/keywordsText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="직업 및 직무 키워드를 입력하세요."
+        android:fontFamily="@font/k2"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/kwsendButton"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#9370DB"
+            android:fontFamily="@font/k1"
+            android:text="검색"/>
+
+        <Button
+            android:id="@+id/areaButton"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#9370DB"
+            android:fontFamily="@font/k1"
+            android:text="지역 선택"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/previousButton"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#9370DB"
+            android:fontFamily="@font/k1"
+            android:text="이전"/>
+
+
+        <Button
+            android:id="@+id/nextButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:backgroundTint="#9370DB"
+            android:fontFamily="@font/k1"
+            android:text="다음" />
+    </LinearLayout>
+
+    <ListView
+        android:id="@+id/APIListView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        >
+    </ListView>
+
+</LinearLayout>

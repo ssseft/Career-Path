@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "942239095547",
+    "project_id": "hakbot-27d07",
+    "storage_bucket": "hakbot-27d07.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:942239095547:android:171449e682d11adec26e5e",
+        "android_client_info": {
+          "package_name": "com.example.wpqkf"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCx64CSJPqpmgNDIS2sfa5awnHl29sFVcw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

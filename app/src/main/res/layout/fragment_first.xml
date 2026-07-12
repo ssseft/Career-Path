@@ -1,0 +1,64 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+
+
+
+    <Button
+        android:id="@+id/buttonAddLecture"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="강의 추가"
+        android:fontFamily="@font/k2"
+        android:textSize="18dp"
+        android:backgroundTint="#9370DB"
+        />
+
+    <Button
+        android:id="@+id/deleteButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:text="강의 삭제"
+        android:fontFamily="@font/k2"
+        android:textSize="18dp"
+        android:backgroundTint="#9370DB"
+        />
+
+    <Button
+        android:id="@+id/btn_good_job"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="추천직업강의"
+        android:fontFamily="@font/k2"
+        android:textSize="18dp"
+        android:backgroundTint="#9370DB"
+        />
+
+
+
+    <TextView
+        android:id="@+id/textViewSelectedLectures"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="선택된 강의:\n"
+        android:layout_marginTop="16dp"
+        android:fontFamily="@font/k2"
+        android:textSize="23dp"
+        />
+
+    <!-- 여기에 추가한 LinearLayout -->
+    <LinearLayout
+        android:id="@+id/linearLayoutForCourses"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="16dp">
+    </LinearLayout>
+
+</LinearLayout>

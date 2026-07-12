@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TableLayout
+        android:id="@+id/tableCourses"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+        <!-- 테이블 헤더 -->
+        <TableRow>
+            <TextView
+                android:text="단원"
+                android:padding="8dp"
+                android:textStyle="bold"/>
+            <TextView
+                android:text="과목명"
+                android:padding="8dp"
+                android:textStyle="bold"/>
+        </TableRow>
+        <!-- 과목 행은 여기에 동적으로 추가됩니다 -->
+    </TableLayout>
+</ScrollView>

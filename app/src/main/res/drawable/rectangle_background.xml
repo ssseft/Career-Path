@@ -1,0 +1,5 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#BB86FC" /> <!-- 배경 색상 설정 -->
+    <corners android:radius="8dp" /> <!-- 모서리 둥글기 설정 -->
+</shape>

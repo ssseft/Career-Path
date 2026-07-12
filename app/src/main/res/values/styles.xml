@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Customize your theme here. -->
+    </style>
+
+    <!-- Custom Text Input Layout Style -->
+    <style name="TextAppearance.App.TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.FilledBox">
+        <item name="android:textColorHint">@color/colorHint</item> <!-- 힌트 텍스트 색상 (화이트를 추천하지만, 보라색에 맞게 조정할 수 있습니다) -->
+        <item name="android:textSize">18sp</item> <!-- 텍스트 크기 -->
+        <item name="colorControlNormal">@color/colorPrimary</item> <!-- 테두리 색상 (기본 상태에서 화이트 또는 연한 보라색) -->
+        <item name="colorControlActivated">@color/colorSecondary</item> <!-- 테두리 색상 (활성화됐을 때 밝은 보라색) -->
+        <item name="colorControlHighlight">@color/colorAccent</item> <!-- 하이라이트 색상 (선택됐을 때의 색상, 밝은 보라색 또는 다른 강조 색상) -->
+        <item name="android:fontFamily">@font/korean</item> <!-- 사용할 폰트 -->
+    </style>
+</resources>
